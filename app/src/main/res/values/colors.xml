@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="fm_primary">#2E7D32</color>
+    <color name="fm_primary_dark">#1B5E20</color>
+    <color name="fm_primary_container">#E8F5E9</color>
+    <color name="fm_secondary">#EF6C00</color>
+    <color name="fm_background">#F6F8F6</color>
+    <color name="fm_surface">#FFFFFF</color>
+    <color name="fm_text_primary">#1F2937</color>
+    <color name="fm_text_secondary">#6B7280</color>
+    <color name="fm_error">#B91C1C</color>
+    <color name="fm_favorite">#DC2626</color>
+</resources>

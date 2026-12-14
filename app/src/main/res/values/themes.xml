@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.GestionTienda" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/fm_primary</item>
+        <item name="colorPrimaryDark">@color/fm_primary_dark</item>
+        <item name="colorPrimaryContainer">@color/fm_primary_container</item>
+        <item name="colorSecondary">@color/fm_secondary</item>
+        <item name="android:windowBackground">@color/fm_background</item>
+    </style>
+
+    <style name="Theme.GestionTienda" parent="Base.Theme.GestionTienda" />
+</resources>

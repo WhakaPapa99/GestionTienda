@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">FreshMarket</string>
+
+    <!-- Login -->
+    <string name="login_subtitle">Neighborhood Supermarket</string>
+    <string name="login_username_hint">Username (e.g. usu_mvl)</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_server_url_hint">Web Server URL</string>
+    <string name="login_btn_submit">Sign in</string>
+    <string name="login_btn_offline">Continue offline (Cart/Favorites only)</string>
+    <string name="login_error_empty">Please enter username and password.</string>
+    <string name="login_error_auth">Invalid credentials or expired session.</string>
+    <string name="login_error_network">Could not reach Web Server (%s). You can enter offline mode to inspect your SQLite cart.</string>
+    <string name="login_error_local_network_perm">You must allow local network access to connect to the XAMPP server (%s).</string>
+
+    <!-- Menu -->
+    <string name="nav_catalogo">Catalog</string>
+    <string name="nav_carrito">Cart</string>
+    <string name="nav_pedidos">Orders</string>
+    <string name="nav_favoritos">Favorites</string>
+    <string name="action_language">Switch language (ES/EN)</string>
+    <string name="action_logout">Sign out</string>
+
+    <!-- Catalog -->
+    <string name="catalog_search_hint">Search product...</string>
+    <string name="catalog_all_categories">All</string>
+    <string name="catalog_stock_fmt">Stock: %d pcs.</string>
+    <string name="catalog_add_btn">Add</string>
+    <string name="catalog_added_fmt">Added: %1$s (%2$d)</string>
+    <string name="catalog_empty">No products match your filter.</string>
+    <string name="catalog_offline_error">Cannot connect to Web Server. Your cart and favorites remain available offline.</string>
+    <string name="btn_retry">Retry</string>
+
+    <!-- Cart -->
+    <string name="cart_empty">Your cart is empty. Add products from the catalog.</string>
+    <string name="cart_unit_price_fmt">Unit: %s</string>
+    <string name="cart_subtotal_fmt">Subtotal: %s</string>
+    <string name="cart_base_imponible">Taxable base:</string>
+    <string name="cart_iva">VAT (10%):</string>
+    <string name="cart_total">Total due:</string>
+    <string name="cart_confirm_btn">Confirm Order</string>
+    <string name="cart_empty_error">Cart is empty.</string>
+    <string name="cart_login_required">Sign in online to submit orders to the server.</string>
+
+    <!-- Confirm order dialog -->
+    <string name="order_dialog_title">Confirm Order</string>
+    <string name="order_client_name">Customer name</string>
+    <string name="order_address">Delivery address</string>
+    <string name="order_notes">Notes (optional)</string>
+    <string name="order_send_btn">Place order</string>
+    <string name="order_cancel_btn">Cancel</string>
+    <string name="order_fields_required">Name and address are required.</string>
+    <string name="order_success_title">Order confirmed!</string>
+    <string name="order_success_msg">Your order #%1$d has been registered for a total of %2$s.</string>
+    <string name="order_error_msg">Order failed: %s</string>
+
+    <!-- Orders -->
+    <string name="orders_empty">You have not placed any orders yet.</string>
+    <string name="orders_offline_error">Could not load order history. Check that Web Server is running.</string>
+    <string name="orders_id_fmt">Order #%d</string>
+    <string name="orders_items_fmt">%d items</string>
+    <string name="orders_detail_title">Order #%d Details</string>
+    <string name="orders_detail_address_fmt">Address: %s</string>
+    <string name="orders_detail_notes_fmt">Notes: %s</string>
+
+    <!-- Favorites -->
+    <string name="favorites_empty">You have no saved favorite products.</string>
+    <string name="favorites_added">Added to favorites</string>
+    <string name="favorites_removed">Removed from favorites</string>
+    <string name="favorites_add_to_cart">Add to cart</string>
+
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="currency_fmt">%.2f €</string>
+</resources>

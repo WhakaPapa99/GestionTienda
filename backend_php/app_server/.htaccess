@@ -1,0 +1,13 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Pasar la cabecera Authorization a PHP cuando se usa Basic Auth (usu_api)
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+</IfModule>
+
+# Restricción a nivel de Apache: solo el Web Server (localhost en desarrollo) puede conectar.
+# Si el Web Server estuviera en otra máquina, sustituye 127.0.0.1 ::1 por su IP.
+<RequireAny>
+    Require ip 127.0.0.1
+    Require ip ::1
+</RequireAny>

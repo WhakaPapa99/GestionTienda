@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">FreshMarket</string>
+
+    <!-- Login -->
+    <string name="login_subtitle">Supermercado de Proximidad</string>
+    <string name="login_username_hint">Usuario (ej. usu_mvl)</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_server_url_hint">URL Web Server</string>
+    <string name="login_btn_submit">Iniciar sesión</string>
+    <string name="login_btn_offline">Entrar sin conexión (Solo Carrito/Favoritos)</string>
+    <string name="login_error_empty">Introduce usuario y contraseña.</string>
+    <string name="login_error_auth">Credenciales incorrectas o sesión caducada.</string>
+    <string name="login_error_network">No se pudo conectar con el servidor Web (%s). Puedes entrar en modo sin conexión para ver tu carrito SQLite.</string>
+    <string name="login_error_local_network_perm">Debes permitir el acceso a la red local para conectar con el servidor XAMPP (%s).</string>
+
+    <!-- Menú -->
+    <string name="nav_catalogo">Catálogo</string>
+    <string name="nav_carrito">Carrito</string>
+    <string name="nav_pedidos">Pedidos</string>
+    <string name="nav_favoritos">Favoritos</string>
+    <string name="action_language">Cambiar idioma (ES/EN)</string>
+    <string name="action_logout">Cerrar sesión</string>
+
+    <!-- Catálogo -->
+    <string name="catalog_search_hint">Buscar producto...</string>
+    <string name="catalog_all_categories">Todas</string>
+    <string name="catalog_stock_fmt">Stock: %d uds.</string>
+    <string name="catalog_add_btn">Añadir</string>
+    <string name="catalog_added_fmt">Añadido: %1$s (%2$d)</string>
+    <string name="catalog_empty">No hay productos que coincidan con el filtro.</string>
+    <string name="catalog_offline_error">Sin conexión con el Web Server. Tu carrito y favoritos siguen disponibles offline.</string>
+    <string name="btn_retry">Reintentar</string>
+
+    <!-- Carrito -->
+    <string name="cart_empty">Tu carrito está vacío. Añade productos desde el catálogo.</string>
+    <string name="cart_unit_price_fmt">Unidad: %s</string>
+    <string name="cart_subtotal_fmt">Subtotal: %s</string>
+    <string name="cart_base_imponible">Base imponible:</string>
+    <string name="cart_iva">IVA (10%):</string>
+    <string name="cart_total">Total a pagar:</string>
+    <string name="cart_confirm_btn">Confirmar Pedido</string>
+    <string name="cart_empty_error">El carrito está vacío.</string>
+    <string name="cart_login_required">Inicia sesión con conexión para tramitar pedidos al servidor.</string>
+
+    <!-- Diálogo confirmar pedido -->
+    <string name="order_dialog_title">Confirmar Pedido</string>
+    <string name="order_client_name">Nombre del cliente</string>
+    <string name="order_address">Dirección de entrega</string>
+    <string name="order_notes">Notas (opcional)</string>
+    <string name="order_send_btn">Enviar pedido</string>
+    <string name="order_cancel_btn">Cancelar</string>
+    <string name="order_fields_required">Nombre y dirección son obligatorios.</string>
+    <string name="order_success_title">¡Pedido confirmado!</string>
+    <string name="order_success_msg">Tu pedido #%1$d ha sido registrado correctamente por un total de %2$s.</string>
+    <string name="order_error_msg">Error al tramitar pedido: %s</string>
+
+    <!-- Pedidos -->
+    <string name="orders_empty">Todavía no has realizado ningún pedido.</string>
+    <string name="orders_offline_error">No se pudo cargar el historial. Verifica que el Web Server esté activo.</string>
+    <string name="orders_id_fmt">Pedido #%d</string>
+    <string name="orders_items_fmt">%d artículos</string>
+    <string name="orders_detail_title">Detalle del Pedido #%d</string>
+    <string name="orders_detail_address_fmt">Dirección: %s</string>
+    <string name="orders_detail_notes_fmt">Notas: %s</string>
+
+    <!-- Favoritos -->
+    <string name="favorites_empty">No tienes productos favoritos guardados.</string>
+    <string name="favorites_added">Añadido a favoritos</string>
+    <string name="favorites_removed">Eliminado de favoritos</string>
+    <string name="favorites_add_to_cart">Al carrito</string>
+
+    <!-- General -->
+    <string name="ok">Aceptar</string>
+    <string name="currency_fmt">%.2f €</string>
+</resources>
